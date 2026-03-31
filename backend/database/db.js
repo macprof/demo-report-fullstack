@@ -4,6 +4,10 @@ const path = require("path");
 const dbPath = path.join(__dirname, "../test_db.db");
 
 class Database {
+  // ...existing code...
+}
+
+module.exports = { Database, dbPath };
   constructor() {
     this.db = null;
   }
